@@ -26,6 +26,7 @@ const files = [
 const assets = [
 	"assets/css/main.css",
 	"assets/css/fontawesome-all.min.css",
+	"assets/docs/Diego_Miura_CV.pdf",
 	"assets/docs/Liu_2025_ApJ_994_162.pdf",
 	"assets/docs/APHY5750_Final_Project_The_Kernel_Trick.pdf",
 	"assets/docs/HIST1568_Final_Paper.pdf",
